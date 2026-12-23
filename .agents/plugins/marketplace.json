@@ -24,7 +24,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Dev-Jahn/khala-network-codex.git",
-        "sha": "1edfdc3d139a20b39a26e4cefefbfa91638519bb"
+        "sha": "781f330980c8f72699286f2fcb05c0a51246086c"
       },
       "policy": {
         "installation": "AVAILABLE",
